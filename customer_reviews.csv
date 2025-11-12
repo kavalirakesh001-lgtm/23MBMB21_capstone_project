@@ -1,0 +1,401 @@
+review_id,customer_id,product_id,review_text,rating,review_date
+1,76,44,Not satisfied,1,2024-01-01
+2,39,47,Highly recommended,4,2024-01-02
+3,26,43,Not satisfied,3,2024-01-03
+4,56,4,Highly recommended,4,2024-01-04
+5,58,37,Terrible experience,3,2024-01-05
+6,10,6,Highly recommended,4,2024-01-06
+7,57,4,Worth the price,4,2024-01-07
+8,16,35,Highly recommended,3,2024-01-08
+9,57,24,Very bad quality,1,2024-01-09
+10,94,33,Not satisfied,2,2024-01-10
+11,54,43,Exceeded expectations,1,2024-01-11
+12,77,4,Worth the price,1,2024-01-12
+13,31,27,Very bad quality,2,2024-01-13
+14,93,42,Great product!,2,2024-01-14
+15,82,23,Great product!,1,2024-01-15
+16,92,27,Not satisfied,2,2024-01-16
+17,75,25,Highly recommended,3,2024-01-17
+18,65,46,Very bad quality,1,2024-01-18
+19,53,3,Not satisfied,2,2024-01-19
+20,93,44,Highly recommended,1,2024-01-20
+21,85,41,Terrible experience,1,2024-01-21
+22,42,41,Great product!,1,2024-01-22
+23,9,21,Not satisfied,3,2024-01-23
+24,1,26,Very bad quality,4,2024-01-24
+25,24,19,Very bad quality,4,2024-01-25
+26,7,13,Very bad quality,4,2024-01-26
+27,22,44,Exceeded expectations,4,2024-01-27
+28,11,26,Very bad quality,5,2024-01-28
+29,99,37,Very bad quality,2,2024-01-29
+30,10,6,Very bad quality,4,2024-01-30
+31,63,40,Worth the price,5,2024-01-31
+32,36,33,Exceeded expectations,3,2024-02-01
+33,18,50,Worth the price,5,2024-02-02
+34,71,7,Worth the price,1,2024-02-03
+35,98,28,Not satisfied,5,2024-02-04
+36,80,26,Exceeded expectations,3,2024-02-05
+37,98,27,Great product!,2,2024-02-06
+38,60,3,Highly recommended,1,2024-02-07
+39,68,24,Highly recommended,4,2024-02-08
+40,15,15,Exceeded expectations,3,2024-02-09
+41,86,31,Exceeded expectations,2,2024-02-10
+42,75,12,Exceeded expectations,2,2024-02-11
+43,26,22,Not satisfied,5,2024-02-12
+44,36,32,Worth the price,3,2024-02-13
+45,62,4,Worth the price,1,2024-02-14
+46,2,40,Very bad quality,2,2024-02-15
+47,82,36,Terrible experience,1,2024-02-16
+48,29,3,Worth the price,4,2024-02-17
+49,8,4,Very bad quality,5,2024-02-18
+50,34,43,Highly recommended,5,2024-02-19
+51,84,15,Not satisfied,4,2024-02-20
+52,28,44,Exceeded expectations,4,2024-02-21
+53,54,25,Very bad quality,3,2024-02-22
+54,82,18,Very bad quality,4,2024-02-23
+55,4,14,Terrible experience,1,2024-02-24
+56,76,33,Not satisfied,3,2024-02-25
+57,29,6,Very bad quality,3,2024-02-26
+58,70,21,Terrible experience,1,2024-02-27
+59,19,18,Worth the price,3,2024-02-28
+60,14,8,Exceeded expectations,4,2024-02-29
+61,79,18,Worth the price,2,2024-03-01
+62,81,27,Not satisfied,3,2024-03-02
+63,99,34,Terrible experience,2,2024-03-03
+64,68,5,Highly recommended,2,2024-03-04
+65,47,44,Very bad quality,1,2024-03-05
+66,20,44,Exceeded expectations,2,2024-03-06
+67,30,35,Highly recommended,5,2024-03-07
+68,65,47,Exceeded expectations,5,2024-03-08
+69,35,22,Very bad quality,4,2024-03-09
+70,49,42,Very bad quality,4,2024-03-10
+71,17,37,Very bad quality,4,2024-03-11
+72,44,29,Great product!,3,2024-03-12
+73,24,9,Terrible experience,3,2024-03-13
+74,12,28,Highly recommended,4,2024-03-14
+75,14,46,Not satisfied,4,2024-03-15
+76,52,50,Exceeded expectations,3,2024-03-16
+77,37,23,Terrible experience,3,2024-03-17
+78,10,13,Worth the price,3,2024-03-18
+79,52,38,Not satisfied,2,2024-03-19
+80,17,4,Exceeded expectations,2,2024-03-20
+81,2,8,Worth the price,1,2024-03-21
+82,14,29,Great product!,3,2024-03-22
+83,45,50,Not satisfied,4,2024-03-23
+84,96,17,Terrible experience,4,2024-03-24
+85,25,23,Great product!,5,2024-03-25
+86,29,17,Very bad quality,1,2024-03-26
+87,25,23,Very bad quality,4,2024-03-27
+88,36,1,Terrible experience,4,2024-03-28
+89,72,30,Not satisfied,3,2024-03-29
+90,33,30,Not satisfied,2,2024-03-30
+91,66,16,Exceeded expectations,2,2024-03-31
+92,90,14,Very bad quality,4,2024-04-01
+93,95,39,Exceeded expectations,5,2024-04-02
+94,57,10,Great product!,4,2024-04-03
+95,72,3,Great product!,3,2024-04-04
+96,92,3,Terrible experience,4,2024-04-05
+97,79,45,Exceeded expectations,1,2024-04-06
+98,30,19,Very bad quality,4,2024-04-07
+99,14,6,Not satisfied,1,2024-04-08
+100,12,44,Great product!,5,2024-04-09
+101,89,8,Exceeded expectations,5,2024-04-10
+102,56,17,Terrible experience,3,2024-04-11
+103,30,2,Very bad quality,2,2024-04-12
+104,35,34,Worth the price,4,2024-04-13
+105,29,35,Very bad quality,4,2024-04-14
+106,81,38,Worth the price,4,2024-04-15
+107,62,14,Very bad quality,3,2024-04-16
+108,88,17,Very bad quality,2,2024-04-17
+109,31,47,Not satisfied,1,2024-04-18
+110,48,42,Highly recommended,2,2024-04-19
+111,13,2,Terrible experience,3,2024-04-20
+112,98,35,Worth the price,3,2024-04-21
+113,52,41,Highly recommended,3,2024-04-22
+114,56,28,Very bad quality,2,2024-04-23
+115,42,32,Highly recommended,5,2024-04-24
+116,28,1,Worth the price,2,2024-04-25
+117,95,2,Not satisfied,5,2024-04-26
+118,49,2,Very bad quality,2,2024-04-27
+119,68,8,Terrible experience,3,2024-04-28
+120,4,50,Worth the price,4,2024-04-29
+121,28,32,Highly recommended,2,2024-04-30
+122,81,40,Great product!,2,2024-05-01
+123,9,15,Not satisfied,2,2024-05-02
+124,11,47,Very bad quality,5,2024-05-03
+125,81,10,Highly recommended,1,2024-05-04
+126,31,46,Worth the price,3,2024-05-05
+127,28,2,Exceeded expectations,4,2024-05-06
+128,57,2,Highly recommended,4,2024-05-07
+129,20,4,Not satisfied,3,2024-05-08
+130,5,40,Great product!,1,2024-05-09
+131,1,13,Very bad quality,1,2024-05-10
+132,8,23,Very bad quality,3,2024-05-11
+133,16,24,Highly recommended,5,2024-05-12
+134,70,40,Highly recommended,1,2024-05-13
+135,30,18,Not satisfied,5,2024-05-14
+136,8,1,Highly recommended,4,2024-05-15
+137,2,20,Very bad quality,1,2024-05-16
+138,48,15,Exceeded expectations,2,2024-05-17
+139,85,37,Worth the price,2,2024-05-18
+140,34,38,Very bad quality,5,2024-05-19
+141,7,5,Very bad quality,3,2024-05-20
+142,23,40,Worth the price,2,2024-05-21
+143,50,4,Worth the price,2,2024-05-22
+144,19,31,Very bad quality,3,2024-05-23
+145,98,20,Worth the price,1,2024-05-24
+146,77,16,Great product!,2,2024-05-25
+147,35,25,Highly recommended,1,2024-05-26
+148,96,16,Worth the price,4,2024-05-27
+149,33,40,Great product!,4,2024-05-28
+150,15,49,Exceeded expectations,3,2024-05-29
+151,94,41,Highly recommended,1,2024-05-30
+152,96,22,Worth the price,2,2024-05-31
+153,32,26,Terrible experience,5,2024-06-01
+154,60,23,Exceeded expectations,2,2024-06-02
+155,18,40,Terrible experience,1,2024-06-03
+156,65,28,Worth the price,1,2024-06-04
+157,70,24,Great product!,5,2024-06-05
+158,71,21,Worth the price,1,2024-06-06
+159,57,19,Highly recommended,3,2024-06-07
+160,71,28,Terrible experience,5,2024-06-08
+161,56,35,Terrible experience,4,2024-06-09
+162,82,22,Highly recommended,3,2024-06-10
+163,18,41,Worth the price,2,2024-06-11
+164,49,42,Worth the price,1,2024-06-12
+165,42,22,Highly recommended,1,2024-06-13
+166,54,46,Exceeded expectations,5,2024-06-14
+167,15,9,Worth the price,1,2024-06-15
+168,33,47,Very bad quality,1,2024-06-16
+169,96,15,Highly recommended,5,2024-06-17
+170,11,29,Great product!,3,2024-06-18
+171,64,15,Great product!,2,2024-06-19
+172,67,23,Terrible experience,4,2024-06-20
+173,48,18,Great product!,3,2024-06-21
+174,4,36,Very bad quality,5,2024-06-22
+175,4,5,Highly recommended,3,2024-06-23
+176,28,42,Worth the price,4,2024-06-24
+177,11,46,Terrible experience,5,2024-06-25
+178,10,29,Not satisfied,3,2024-06-26
+179,17,28,Great product!,2,2024-06-27
+180,20,35,Very bad quality,5,2024-06-28
+181,84,10,Terrible experience,2,2024-06-29
+182,64,38,Great product!,1,2024-06-30
+183,4,11,Exceeded expectations,3,2024-07-01
+184,63,34,Worth the price,5,2024-07-02
+185,14,16,Worth the price,1,2024-07-03
+186,43,38,Highly recommended,5,2024-07-04
+187,4,40,Exceeded expectations,5,2024-07-05
+188,10,11,Exceeded expectations,5,2024-07-06
+189,14,31,Worth the price,3,2024-07-07
+190,44,25,Worth the price,2,2024-07-08
+191,47,15,Exceeded expectations,3,2024-07-09
+192,36,30,Great product!,1,2024-07-10
+193,63,50,Very bad quality,5,2024-07-11
+194,73,1,Exceeded expectations,4,2024-07-12
+195,73,48,Exceeded expectations,3,2024-07-13
+196,58,43,Great product!,3,2024-07-14
+197,55,27,Terrible experience,4,2024-07-15
+198,50,31,Not satisfied,3,2024-07-16
+199,24,19,Very bad quality,5,2024-07-17
+200,49,7,Terrible experience,5,2024-07-18
+201,2,29,Highly recommended,5,2024-07-19
+202,97,41,Worth the price,4,2024-07-20
+203,38,12,Very bad quality,4,2024-07-21
+204,76,36,Worth the price,2,2024-07-22
+205,96,38,Exceeded expectations,1,2024-07-23
+206,50,38,Great product!,3,2024-07-24
+207,87,18,Not satisfied,5,2024-07-25
+208,48,20,Great product!,1,2024-07-26
+209,14,21,Great product!,3,2024-07-27
+210,3,43,Not satisfied,1,2024-07-28
+211,14,46,Terrible experience,3,2024-07-29
+212,95,21,Highly recommended,1,2024-07-30
+213,48,49,Great product!,4,2024-07-31
+214,32,29,Very bad quality,5,2024-08-01
+215,45,20,Worth the price,4,2024-08-02
+216,26,1,Exceeded expectations,4,2024-08-03
+217,88,31,Highly recommended,2,2024-08-04
+218,100,33,Exceeded expectations,3,2024-08-05
+219,9,49,Not satisfied,1,2024-08-06
+220,72,36,Great product!,2,2024-08-07
+221,34,2,Great product!,3,2024-08-08
+222,5,29,Very bad quality,4,2024-08-09
+223,93,38,Exceeded expectations,1,2024-08-10
+224,7,25,Worth the price,5,2024-08-11
+225,21,22,Very bad quality,3,2024-08-12
+226,3,41,Exceeded expectations,5,2024-08-13
+227,48,31,Terrible experience,3,2024-08-14
+228,60,35,Not satisfied,3,2024-08-15
+229,33,24,Highly recommended,4,2024-08-16
+230,8,14,Terrible experience,5,2024-08-17
+231,12,26,Terrible experience,1,2024-08-18
+232,94,48,Highly recommended,3,2024-08-19
+233,81,31,Very bad quality,1,2024-08-20
+234,94,36,Terrible experience,3,2024-08-21
+235,54,7,Highly recommended,5,2024-08-22
+236,55,50,Highly recommended,5,2024-08-23
+237,79,13,Exceeded expectations,2,2024-08-24
+238,62,49,Terrible experience,2,2024-08-25
+239,44,23,Highly recommended,3,2024-08-26
+240,30,46,Terrible experience,2,2024-08-27
+241,49,45,Highly recommended,1,2024-08-28
+242,7,38,Terrible experience,2,2024-08-29
+243,20,46,Worth the price,3,2024-08-30
+244,74,31,Terrible experience,3,2024-08-31
+245,87,43,Worth the price,5,2024-09-01
+246,11,9,Terrible experience,3,2024-09-02
+247,10,4,Terrible experience,2,2024-09-03
+248,9,28,Highly recommended,4,2024-09-04
+249,80,41,Exceeded expectations,4,2024-09-05
+250,32,39,Not satisfied,3,2024-09-06
+251,33,27,Very bad quality,3,2024-09-07
+252,2,27,Exceeded expectations,2,2024-09-08
+253,98,31,Not satisfied,5,2024-09-09
+254,44,44,Not satisfied,5,2024-09-10
+255,80,43,Exceeded expectations,1,2024-09-11
+256,71,6,Terrible experience,2,2024-09-12
+257,15,30,Very bad quality,2,2024-09-13
+258,81,20,Not satisfied,5,2024-09-14
+259,56,40,Terrible experience,1,2024-09-15
+260,61,26,Terrible experience,2,2024-09-16
+261,21,50,Terrible experience,2,2024-09-17
+262,85,22,Terrible experience,3,2024-09-18
+263,94,34,Terrible experience,2,2024-09-19
+264,41,6,Highly recommended,3,2024-09-20
+265,10,47,Exceeded expectations,4,2024-09-21
+266,85,8,Very bad quality,5,2024-09-22
+267,89,19,Not satisfied,1,2024-09-23
+268,51,42,Exceeded expectations,1,2024-09-24
+269,58,49,Great product!,1,2024-09-25
+270,23,25,Terrible experience,5,2024-09-26
+271,7,25,Not satisfied,4,2024-09-27
+272,95,3,Highly recommended,3,2024-09-28
+273,49,49,Very bad quality,4,2024-09-29
+274,28,1,Highly recommended,3,2024-09-30
+275,70,2,Not satisfied,2,2024-10-01
+276,3,24,Exceeded expectations,3,2024-10-02
+277,8,1,Exceeded expectations,4,2024-10-03
+278,25,9,Exceeded expectations,1,2024-10-04
+279,46,32,Highly recommended,4,2024-10-05
+280,37,36,Very bad quality,3,2024-10-06
+281,19,15,Terrible experience,1,2024-10-07
+282,36,40,Highly recommended,2,2024-10-08
+283,34,31,Very bad quality,3,2024-10-09
+284,53,12,Very bad quality,2,2024-10-10
+285,57,36,Not satisfied,2,2024-10-11
+286,89,30,Terrible experience,4,2024-10-12
+287,81,41,Highly recommended,3,2024-10-13
+288,30,8,Terrible experience,3,2024-10-14
+289,91,12,Terrible experience,4,2024-10-15
+290,53,16,Not satisfied,1,2024-10-16
+291,19,18,Exceeded expectations,2,2024-10-17
+292,35,45,Very bad quality,1,2024-10-18
+293,75,37,Not satisfied,5,2024-10-19
+294,83,28,Very bad quality,1,2024-10-20
+295,38,28,Great product!,5,2024-10-21
+296,16,45,Terrible experience,1,2024-10-22
+297,20,23,Terrible experience,2,2024-10-23
+298,11,12,Not satisfied,4,2024-10-24
+299,70,7,Great product!,5,2024-10-25
+300,51,17,Great product!,1,2024-10-26
+301,46,33,Great product!,2,2024-10-27
+302,68,24,Terrible experience,5,2024-10-28
+303,83,22,Very bad quality,2,2024-10-29
+304,80,25,Very bad quality,2,2024-10-30
+305,14,49,Highly recommended,4,2024-10-31
+306,59,50,Highly recommended,1,2024-11-01
+307,89,9,Terrible experience,5,2024-11-02
+308,78,6,Worth the price,5,2024-11-03
+309,33,13,Exceeded expectations,5,2024-11-04
+310,40,43,Very bad quality,2,2024-11-05
+311,90,23,Highly recommended,1,2024-11-06
+312,4,44,Great product!,3,2024-11-07
+313,53,33,Terrible experience,2,2024-11-08
+314,12,28,Not satisfied,5,2024-11-09
+315,90,15,Terrible experience,4,2024-11-10
+316,4,18,Not satisfied,5,2024-11-11
+317,3,8,Very bad quality,4,2024-11-12
+318,33,26,Terrible experience,4,2024-11-13
+319,21,15,Exceeded expectations,1,2024-11-14
+320,50,15,Not satisfied,1,2024-11-15
+321,30,2,Worth the price,1,2024-11-16
+322,36,40,Worth the price,3,2024-11-17
+323,57,47,Not satisfied,2,2024-11-18
+324,57,25,Very bad quality,5,2024-11-19
+325,94,27,Very bad quality,1,2024-11-20
+326,49,47,Very bad quality,5,2024-11-21
+327,57,26,Great product!,4,2024-11-22
+328,68,32,Highly recommended,1,2024-11-23
+329,18,22,Very bad quality,1,2024-11-24
+330,67,26,Very bad quality,2,2024-11-25
+331,87,27,Very bad quality,2,2024-11-26
+332,32,36,Highly recommended,2,2024-11-27
+333,18,31,Not satisfied,3,2024-11-28
+334,35,26,Worth the price,1,2024-11-29
+335,28,4,Worth the price,1,2024-11-30
+336,59,46,Great product!,4,2024-12-01
+337,87,45,Worth the price,5,2024-12-02
+338,60,10,Very bad quality,2,2024-12-03
+339,13,15,Terrible experience,5,2024-12-04
+340,32,49,Great product!,2,2024-12-05
+341,69,17,Worth the price,2,2024-12-06
+342,34,41,Terrible experience,1,2024-12-07
+343,59,40,Terrible experience,3,2024-12-08
+344,70,44,Not satisfied,3,2024-12-09
+345,33,1,Very bad quality,4,2024-12-10
+346,65,25,Worth the price,1,2024-12-11
+347,40,29,Very bad quality,1,2024-12-12
+348,14,42,Exceeded expectations,3,2024-12-13
+349,38,12,Worth the price,1,2024-12-14
+350,45,16,Exceeded expectations,1,2024-12-15
+351,1,9,Exceeded expectations,4,2024-12-16
+352,90,39,Highly recommended,5,2024-12-17
+353,53,50,Worth the price,3,2024-12-18
+354,4,8,Highly recommended,1,2024-12-19
+355,87,12,Worth the price,5,2024-12-20
+356,86,16,Exceeded expectations,3,2024-12-21
+357,2,45,Exceeded expectations,4,2024-12-22
+358,17,23,Terrible experience,1,2024-12-23
+359,37,15,Not satisfied,3,2024-12-24
+360,51,17,Terrible experience,1,2024-12-25
+361,73,30,Worth the price,4,2024-12-26
+362,43,20,Not satisfied,2,2024-12-27
+363,62,8,Not satisfied,5,2024-12-28
+364,2,42,Exceeded expectations,1,2024-12-29
+365,66,22,Exceeded expectations,4,2024-12-30
+366,92,13,Great product!,1,2024-12-31
+367,53,37,Terrible experience,4,2025-01-01
+368,46,38,Terrible experience,3,2025-01-02
+369,30,8,Great product!,5,2025-01-03
+370,96,4,Highly recommended,4,2025-01-04
+371,4,3,Exceeded expectations,2,2025-01-05
+372,29,39,Great product!,1,2025-01-06
+373,14,32,Not satisfied,3,2025-01-07
+374,87,40,Terrible experience,3,2025-01-08
+375,49,32,Very bad quality,1,2025-01-09
+376,93,21,Highly recommended,3,2025-01-10
+377,67,30,Worth the price,2,2025-01-11
+378,56,37,Very bad quality,2,2025-01-12
+379,52,20,Worth the price,1,2025-01-13
+380,21,46,Not satisfied,2,2025-01-14
+381,57,45,Exceeded expectations,2,2025-01-15
+382,69,41,Highly recommended,1,2025-01-16
+383,97,50,Very bad quality,3,2025-01-17
+384,55,20,Highly recommended,2,2025-01-18
+385,94,6,Not satisfied,1,2025-01-19
+386,95,25,Great product!,3,2025-01-20
+387,53,38,Highly recommended,1,2025-01-21
+388,44,39,Worth the price,5,2025-01-22
+389,15,20,Exceeded expectations,3,2025-01-23
+390,27,15,Exceeded expectations,5,2025-01-24
+391,88,23,Great product!,5,2025-01-25
+392,14,41,Very bad quality,5,2025-01-26
+393,40,4,Exceeded expectations,3,2025-01-27
+394,70,17,Worth the price,3,2025-01-28
+395,25,12,Great product!,4,2025-01-29
+396,98,41,Great product!,1,2025-01-30
+397,65,24,Terrible experience,5,2025-01-31
+398,3,5,Very bad quality,2,2025-02-01
+399,25,14,Great product!,1,2025-02-02
+400,75,3,Not satisfied,2,2025-02-03
